@@ -25,3 +25,7 @@ Functions are as follows:
 | N/A          | ToHSV         | u_int32_t,HSLPixel,RGBPixel | HSVPixel  |
 | u_int32_t    | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | N/A       |
 | N/A          | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | u_int32_t |
+
+* It is highly recommended that, in a loop context, a single Pixel is created and then edited in place by the N/A return value functions. This will save the overhead of copying. 
+
+* Conversion between RGB<->HSL/HSV is much slower than Raw<->RGB due to the transition between floating and integer numbers. HSL<->HSV is the slowest of all, requiring a =n intermediate conversion to RGB first. If possible use RGB values or Raw in a loop. 
