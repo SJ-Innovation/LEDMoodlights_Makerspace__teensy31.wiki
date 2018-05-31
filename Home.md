@@ -6,7 +6,7 @@
 
 ## [Features](Features):
 
--- High Level User API for writing new effects -> [Effect Function API][Effect-Function-API]
+-- High Level User API for writing new effects -> [Effect Function API](Effect-Function-API)
 
 -- Extensive and expandable library of colours for effects -> [Colour Pixel API](Colour-Pixel-API)
 
