@@ -15,13 +15,13 @@ Use of **ColourConverter** to convert between types has been built to be as tran
 
 Functions are as follows:
 
-| Return Value | Function Name | Arg 1                       | Arg 2     |   |
-|--------------|---------------|-----------------------------|-----------|---|
-| RGBPixel     | ToRGB         | u_int32_t,HSLPixel,HSVPixel | N/A       |   |
-| N/A          | ToRGB         | u_int32_t,HSLPixel,HSVPixel | RGBPixel  |   |
-| HSLPixel     | ToHSL         | u_int32_t,RGBPixel,HSVPixel | N/A       |   |
-| N/A          | ToHSL         | u_int32_t,RGBPixel,HSVPixel | HSLPixel  |   |
-| HSVPixel     | ToHSV         | u_int32_t,HSLPixel,RGBPixel | N/A       |   |
-| N/A          | ToHSV         | u_int32_t,HSLPixel,RGBPixel | HSVPixel  |   |
-| u_int32_t    | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | N/A       |   |
-| N/A          | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | u_int32_t |   |
+| Return Value | Function Name | Arg 1                       | Arg 2     |
+|--------------|---------------|-----------------------------|-----------|
+| RGBPixel     | ToRGB         | u_int32_t,HSLPixel,HSVPixel | N/A       |
+| N/A          | ToRGB         | u_int32_t,HSLPixel,HSVPixel | RGBPixel  |
+| HSLPixel     | ToHSL         | u_int32_t,RGBPixel,HSVPixel | N/A       |
+| N/A          | ToHSL         | u_int32_t,RGBPixel,HSVPixel | HSLPixel  |
+| HSVPixel     | ToHSV         | u_int32_t,HSLPixel,RGBPixel | N/A       |
+| N/A          | ToHSV         | u_int32_t,HSLPixel,RGBPixel | HSVPixel  |
+| u_int32_t    | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | N/A       |
+| N/A          | ToRaw         | RGBPixel,HSLPixel,HSVPixel  | u_int32_t |
