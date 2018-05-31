@@ -18,9 +18,15 @@ Effect functions can be registered by any of the following methods:
 1.  `RegisterEffectFunctionTo(u_int8_t Index, float Frequency, float DisplayTime, void (*EffectFunction)(void));`
 
 This registers an effect function to the given Index in the effect order table.
+
+2.  `RegisterNextEffect(float Frequency, float DisplayTime, void (*EffectFunction)(void));`
+
+This registers an effect to the next available space in the effect table. If in doubt. Use this one. 
+
 **Index** -> This _must_ be in the range of 0->MAX_EFFECT_FUNCTIONS. Effects registered with a lower index will occour earlier than those with a higher index. Each time the effect changes the currently selected index increases by 1. 
 
 **Frequency** -> This represents how many times per second an effect function is set to fire at. Can be any +ve non zero representing the call rate in Hz.
 
+**DisplayTime** -> How long the effect is to run for, in Seconds, before changing to the next effect in the effect table. 
 
-2.  `RegisterNextEffect(float Frequency, float DisplayTime, void (*EffectFunction)(void));`
+**EffectFunction** -> Pointer to the effect function to register. Sounds complicated. Really isnt, literally just the name of the effect function you defined. See Examples for ideas. Effect functions must have no arguments and return void. 
