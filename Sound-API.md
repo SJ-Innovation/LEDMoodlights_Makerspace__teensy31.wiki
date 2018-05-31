@@ -1,10 +1,10 @@
 The sound API has been built to make it as simple as possible to write effects that are dependant on characteristics of an input sound wave. Whether this be from a sound system, MP3 player etc. 
 
-## Sound Functions
+## **Sound Functions**
 
 From CustomEffects.cpp, the sound API is available from **SoundAnalyser** which uses the various Analysers below to carry out the Built In functions also listed. 
 
-### Raw Analysers & Useful Functions
+## Raw Analysers & Useful Functions
 
 * **FFTAnalyser** -> Produces a 1024 point Fourier Transform of the input sound wave. Internally this has the relative powers of all 1024 frequencies. **Note: Each Bin is 43Hz from the previous. Therefore Fbin = BinIndex * 43 -> See builtin FreqOf() Function.**
     * **.output[BinIndex]** -> Raw u_int16_t of each of the 512 (0-511) frequency bins of the FFT. See TeensyAudio Library for more info.
@@ -17,8 +17,9 @@ From CustomEffects.cpp, the sound API is available from **SoundAnalyser** which 
 * **RMSAnalyser** -> Produces an output that represents the time dependant volume of the sound input
     * .**read()** -> Float (0-1) representing the maximum peak detected. Not affected by DC offset. 
 
+***
 
-### Derived Analysers & Outputs
+## Derived Analysers & Outputs
 
 * **BeatDetector** -> Produces an output whenever a beat was detected in the input sound
 
