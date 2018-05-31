@@ -1,4 +1,4 @@
-# **Effect Function API**
+
 
 ### Important Notes
 Effects are not called in the main loop at maximum frequency unless specifically ordered to do so. 
