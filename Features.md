@@ -1,6 +1,6 @@
 # Features
 
-[Effect Function API](wiki/Effect-Function-API)
+[Effect Function API](Effect-Function-API)
 
 Colour/Pixel API
 
