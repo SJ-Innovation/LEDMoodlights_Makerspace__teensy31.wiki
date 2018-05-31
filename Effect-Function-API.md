@@ -42,6 +42,6 @@ Effects are called in the order set by their position in the effect registration
 
 They are called for the duration, and at the frequency set by their registration parameters. It is more than possible to write the same effect function to the register multiple times with different parameters. This is fine. 
 
-Before the effect function is called, PreCall (CustomEffects.cpp) is called. This happens regardless of the effect function being called next.
+Before the effect function is called, **PreCall** (CustomEffects.cpp) is called. This happens regardless of the effect function being called next.
 
-After the effect function returns, and before returning to the main loop, PostCall (CustomEffects.cpp) is called, this happens regardless of the effect called prior or next. 
+After the effect function returns, and before returning to the main loop, **PostCall** (CustomEffects.cpp) is called, this happens regardless of the effect called prior or next. 
