@@ -1,1 +1,26 @@
-Effect Function API
+# **Effect Function API**
+
+### Important Notes
+Effects are not called in the main loop at maximum frequency unless specifically ordered to do so. 
+
+Effect should be written as functions in the CustomEffects.cpp file. They should NOT be prototyped in CustomEffects.h, instead they should be prototyped just above the RegisterCustomEffects function so as to keep the file readable. 
+
+External files may be included in CustomEffects.cpp as long as the effect function is accessible from the RegisterCustomEffects function.
+
+
+***
+
+## Registering New Effects
+
+New effects are registered in the **RegisterCustomEffects** function (CustomEffects.cpp) which is called once, and only once at initialisation. This function must **_NEVER_** be called by any effect functions. 
+
+Effect functions can be registered by any of the following methods:
+1.  `RegisterEffectFunctionTo(u_int8_t Index, float Frequency, float DisplayTime, void (*EffectFunction)(void));`
+
+This registers an effect function to the given Index in the effect order table.
+**Index** -> This _must_ be in the range of 0->MAX_EFFECT_FUNCTIONS. Effects registered with a lower index will occour earlier than those with a higher index. Each time the effect changes the currently selected index increases by 1. 
+
+**Frequency** -> This represents how many times per second an effect function is set to fire at. Can be any +ve non zero representing the call rate in Hz.
+
+
+2.  `RegisterNextEffect(float Frequency, float DisplayTime, void (*EffectFunction)(void));`
