@@ -1,4 +1,4 @@
-# Features
+
 
 ## [Effect Function API](Effect-Function-API)
 
